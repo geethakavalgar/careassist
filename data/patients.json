@@ -1,0 +1,60 @@
+[
+  {
+    "patient_id": "P-1001",
+    "name": "Maria Johnson",
+    "age": 58,
+    "sex": "Female",
+    "conditions": ["Diabetes", "Hypertension"],
+    "medications": ["Metformin", "Lisinopril"],
+    "missed_appointments_last_6_months": 2,
+    "emergency_visits_last_12_months": 1,
+    "lab_results": [
+      { "name": "A1c", "value": "8.4", "interpretation": "high" },
+      { "name": "Blood Pressure", "value": "148/92", "interpretation": "high" },
+      { "name": "LDL", "value": "141", "interpretation": "high" }
+    ],
+    "visit_note": {
+      "chief_complaint": "Follow-up visit for diabetes and blood pressure management",
+      "assessment": "Glycemic control remains above goal. Blood pressure also elevated compared to previous visit.",
+      "plan": "Continue current medications, reinforce home monitoring, and arrange follow-up in 6 weeks."
+    }
+  },
+  {
+    "patient_id": "P-1002",
+    "name": "David Lee",
+    "age": 44,
+    "sex": "Male",
+    "conditions": ["Asthma", "Hyperlipidemia"],
+    "medications": ["Albuterol inhaler", "Atorvastatin"],
+    "missed_appointments_last_6_months": 0,
+    "emergency_visits_last_12_months": 2,
+    "lab_results": [
+      { "name": "LDL", "value": "135", "interpretation": "high" },
+      { "name": "Blood Pressure", "value": "128/82", "interpretation": "normal" }
+    ],
+    "visit_note": {
+      "chief_complaint": "Shortness of breath with seasonal triggers",
+      "assessment": "Asthma symptoms intermittently uncontrolled during spring allergy season.",
+      "plan": "Review inhaler technique, assess controller therapy adherence, and schedule pulmonary follow-up."
+    }
+  },
+  {
+    "patient_id": "P-1003",
+    "name": "Angela Carter",
+    "age": 67,
+    "sex": "Female",
+    "conditions": ["Chronic kidney disease", "Hypertension"],
+    "medications": ["Losartan"],
+    "missed_appointments_last_6_months": 3,
+    "emergency_visits_last_12_months": 3,
+    "lab_results": [
+      { "name": "Blood Pressure", "value": "152/88", "interpretation": "high" },
+      { "name": "Creatinine", "value": "1.8", "interpretation": "high" }
+    ],
+    "visit_note": {
+      "chief_complaint": "Routine chronic disease follow-up",
+      "assessment": "Patient has missed multiple visits and has persistent blood pressure elevation.",
+      "plan": "Discuss medication adherence, coordinate nephrology follow-up, and reassess care barriers."
+    }
+  }
+]
